@@ -1,0 +1,77 @@
+#hero-gallery{
+    padding-top: 60px;
+    padding-bottom: 150px;
+    background-color: rgba(24, 24, 24, 1);
+}
+
+.hero-gallery{
+    color: white;
+}
+
+.gallery-title{
+    font-weight: 400;
+        font-size: 52px;
+        line-height: 62px;
+        letter-spacing: 0.2px;
+        text-align: center;
+        padding-bottom: 27px;
+}
+
+.gallery-subtitle{
+    font-weight: 400;
+        font-size: 20px;
+        line-height: 30px;
+        letter-spacing: 0.2px;
+        text-align: center;
+        padding-bottom: 54px;
+}
+
+.gallery-img1{
+    display: flex;
+    gap: 33px;
+    justify-content: center;
+        padding-bottom: 44px;
+}
+
+.gallery-img1 img{
+    border-radius: 13px;
+}
+
+.gallery-img2{
+    display: flex;
+    justify-content: center;
+    gap: 33px;
+padding-bottom: 44px;
+}
+
+.gallery-img2 img{
+    border-radius: 13px;
+}
+
+.gallery-btn{
+    width: 159px;
+        height: 52px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 1;
+        border: 1px solid rgba(255, 255, 255, 1);
+        background-color: transparent;
+        color: white;
+            font-weight: 500;
+            font-size: 17px;
+            line-height: 25px;
+            letter-spacing: 0.2px;
+            transition: 0.3s;
+}
+
+.gallery-btn:hover{
+    background-color: white;
+    color:rgba(24, 24, 24, 1);
+}
+
+.gallery-button{
+    display: flex;
+    justify-content: center;
+
+}
